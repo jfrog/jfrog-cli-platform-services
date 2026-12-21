@@ -11,10 +11,10 @@
   },
   "license": "ISC",
   "devDependencies": {
-    "jfrog-workers": "^0.19.0",
+    "jfrog-workers": "^0.22.0",
     "typescript": "^5.9.3"
 {{- if .HasTests }},
-    "@golevelup/ts-jest": "^3.0.0",
+    "@golevelup/ts-jest": "^3.0.1",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
     "jest-jasmine2": "^30.5.2",
